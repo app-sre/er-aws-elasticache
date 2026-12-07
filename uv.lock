@@ -85,29 +85,29 @@ wheels = [
 
 [[package]]
 name = "boto3"
-version = "1.44.7"
+version = "1.44.18"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "botocore" },
     { name = "jmespath" },
     { name = "s3transfer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e9/43/710e43de1b424bd0b45efbfcde5bc27d96a9f8c4986428f02bd8b6eb1b3e/boto3-1.44.7.tar.gz", hash = "sha256:cc19922a2db90ac98f259b5290e08fcf7143a314eb6b2e430afec26a5d1f4e10", size = 112766, upload-time = "2026-11-19T20:34:14.541Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/32/20/88578d1af4a43f0f7af294b7acc5950659331389b0e80bff675f89672623/boto3-1.44.18.tar.gz", hash = "sha256:232b51762ec4dc19e3d309f06494b5107101fd487aac9a976f7dfab2a2277304", size = 113600, upload-time = "2026-12-02T17:38:25.246Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/55/39/1b35b73d9f62c9a722ece0eed6673de7a56803bfb1f89926a36445cceab9/boto3-1.44.7-py3-none-any.whl", hash = "sha256:15fac273416d37cd5e3f0c02b33fd8d7f27d3e64c5f64b911f8b953772302609", size = 140157, upload-time = "2026-11-19T20:34:12.236Z" },
+    { url = "https://files.pythonhosted.org/packages/14/ff/b6afdb80b12550d58f4fc0b6ba889bf944846c981c14de5f24c6626ee4fc/boto3-1.44.18-py3-none-any.whl", hash = "sha256:f5a718e7a500dbbaa4a229d64f60f3251f66b1d7923eafc7943ac35ffd156797", size = 140590, upload-time = "2026-12-02T17:38:23.841Z" },
 ]
 
 [[package]]
 name = "boto3-stubs-lite"
-version = "1.44.7"
+version = "1.44.18"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "botocore-stubs" },
     { name = "types-s3transfer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ea/00/117255e4a8b1d3dd1dc4145fb442a3ae54c97bb1128974bd3f4d7d96f590/boto3_stubs_lite-1.44.7.tar.gz", hash = "sha256:354d343d4e6c4aad8d16ef406e70a5e1e5bcf87965aa853fc26cd45b5621febf", size = 76555, upload-time = "2026-11-19T23:47:57.432Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d4/88/1356d43b39c313d684491371649332dc614c2ca26297b1f55745ccf9ab3b/boto3_stubs_lite-1.44.18.tar.gz", hash = "sha256:d1f98c2274f3d3c9264c4aa127674ef49f4916f39af809759583375945c4563b", size = 78230, upload-time = "2026-12-03T11:59:45.07Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f0/3d/1ea344e0ae690812255fc7da30f26b5a6a1e330f39b73ff69c1e9692d803/boto3_stubs_lite-1.44.7-py3-none-any.whl", hash = "sha256:5cee671fc70928ce85ad7b283bf05e1a341d40591821427b95d70bc85c8363ba", size = 43918, upload-time = "2026-11-19T23:47:50.342Z" },
+    { url = "https://files.pythonhosted.org/packages/a4/81/658d8a79db76443c75e47df431cb744fab207a25ee042e9969448f1ef505/boto3_stubs_lite-1.44.18-py3-none-any.whl", hash = "sha256:99a454d6ee7a0085d3547d68c8226249ce7b1da9e29168c97ad02cbef3b758cc", size = 44449, upload-time = "2026-12-03T11:59:40.439Z" },
 ]
 
 [package.optional-dependencies]
@@ -120,16 +120,16 @@ elasticache = [
 
 [[package]]
 name = "botocore"
-version = "1.44.14"
+version = "1.44.19"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jmespath" },
     { name = "python-dateutil" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/de/8b/f0543e19cd325415b32fb8ab351b5096bc4abb92636497e04a1106d3c9c5/botocore-1.44.14.tar.gz", hash = "sha256:218052b546bb5ffb34df9964256d7bbe73a0cc5ce1c090c910f5222743f4ff9f", size = 17478709, upload-time = "2026-11-29T22:42:29.651Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/05/05/5f8a00fb3304d9861944b087c360ea67539ea2515188e9bc5390653237ac/botocore-1.44.19.tar.gz", hash = "sha256:52d58a57c30c460fd167c6548327636cb1c9f03e99a0a9194827589d5e843a57", size = 17807334, upload-time = "2026-12-04T20:21:40.887Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2a/1f/4f8d3a730ed837f74aeecccac8f9c96b1d8fe44f8033de25ef0acdd6b0c9/botocore-1.44.14-py3-none-any.whl", hash = "sha256:1f3cd69aada0fdc7b0b9e2fe5b9af7a527a1a9051151b05c5f16d4d23a4c0523", size = 17184544, upload-time = "2026-11-29T22:42:25.443Z" },
+    { url = "https://files.pythonhosted.org/packages/00/d8/2fd3579cd466dc24fddb092a767ee2addfd36914765d3499b0a2dc531eae/botocore-1.44.19-py3-none-any.whl", hash = "sha256:9988f00452e58376f2836b27af8572747f14ac00a873b3f4132efeac9c0a12a0", size = 17519907, upload-time = "2026-12-04T20:21:38.456Z" },
 ]
 
 [[package]]
@@ -217,14 +217,14 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "boto3", specifier = "==1.44.7" },
+    { name = "boto3", specifier = "==1.44.18" },
     { name = "external-resources-io", specifier = "==0.7.2" },
     { name = "pydantic", specifier = "==2.14.4" },
 ]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "boto3-stubs-lite", extras = ["elasticache", "ec2"], specifier = "==1.44.7" },
+    { name = "boto3-stubs-lite", extras = ["elasticache", "ec2"], specifier = "==1.44.18" },
     { name = "erv2-itest", specifier = "==0.2.1" },
     { name = "external-resources-io", extras = ["cli"], specifier = "==0.7.2" },
     { name = "mypy", specifier = "==2.4.1" },
