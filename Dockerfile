@@ -1,4 +1,4 @@
-FROM quay.io/redhat-services-prod/app-sre-tenant/er-base-terraform-main/er-base-terraform-main:0.6.0-33@sha256:e5551f6331fe589fcd2d8a4d85833c2fbc20d71920c9809d9797293ed367ff95 AS base
+FROM quay.io/redhat-services-prod/app-sre-tenant/er-base-terraform-main/er-base-terraform-main:0.6.0-43@sha256:e92a54e261a0a2d3389ac1cc883481b643bdbeb280253d38f0709f7130937067 AS base
 # keep in sync with pyproject.toml
 LABEL konflux.additional-tags="0.12.0"
 ENV TERRAFORM_MODULE_SRC_DIR="./terraform"
